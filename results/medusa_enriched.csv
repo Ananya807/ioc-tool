@@ -1,0 +1,36 @@
+id,value,type,source,date_added,vt_malicious,vt_suspicious,vt_harmless,vt_undetected,vt_status,abuse_score,abuse_reports,abuse_country,abuse_isp,enriched_at
+22,3324.requestcatcher.com,domain,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,1,2,54,35,ok,,,,,2026-12-17T07:48:27+00:00
+23,erp.ranasons.com,domain,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,6,2,54,30,ok,,,,,2026-12-17T07:48:44+00:00
+24,oast.fun,domain,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,12,0,50,30,ok,,,,,2026-12-17T07:49:00+00:00
+25,oast.pro,domain,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,15,1,46,30,ok,,,,,2026-12-17T07:49:16+00:00
+26,oast.site,domain,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,11,2,47,32,ok,,,,,2026-12-17T07:49:33+00:00
+1,143.110.243.154,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,6,1,52,33,ok,0,0,IN,"DigitalOcean, LLC",2026-12-17T06:59:26+00:00
+2,143.244.47.89,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,10,4,49,29,ok,58,159,US,Datacamp Limited,2026-12-17T06:59:44+00:00
+3,146.70.172.247,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,3,2,52,35,ok,16,17,US,M247 LTD Los Angeles Infrastructure,2026-12-17T07:00:02+00:00
+4,155.2.215.69,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,7,2,51,32,ok,69,41,US,"VPN Consumer Houston, TX, United States of America",2026-12-17T07:00:19+00:00
+5,155.2.215.71,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,5,2,54,31,ok,82,47,US,"VPN Consumer Houston, TX, United States of America",2026-12-17T07:00:37+00:00
+6,167.88.166.173,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,4,2,52,34,ok,0,1,US,RouterHosting LLC,2026-12-17T07:43:47+00:00
+7,185.135.86.185,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,4,2,51,35,ok,0,0,LV,Melbikomas UAB,2026-12-17T07:44:04+00:00
+8,185.238.231.16,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,9,2,49,32,ok,38,26,US,Invermae Solutions SL,2026-12-17T07:44:22+00:00
+9,185.238.231.4,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,12,2,50,28,ok,39,27,US,Invermae Solutions SL,2026-12-17T07:44:39+00:00
+10,185.238.231.77,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,8,3,50,31,ok,38,32,US,Invermae Solutions SL,2026-12-17T07:44:57+00:00
+11,185.238.231.85,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,11,2,50,29,ok,35,21,US,Invermae Solutions SL,2026-12-17T07:45:15+00:00
+12,185.238.231.98,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,12,3,48,29,ok,35,30,US,Invermae Solutions SL,2026-12-17T07:45:32+00:00
+13,23.234.106.242,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,3,1,53,35,ok,38,57,US,"tzulo, inc.",2026-12-17T07:45:50+00:00
+14,23.234.89.195,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,3,2,53,34,ok,20,41,US,"tzulo, inc.",2026-12-17T07:46:07+00:00
+15,23.234.93.112,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,4,1,54,33,ok,29,6,US,"Urban GIS, Inc",2026-12-17T07:46:25+00:00
+16,37.19.21.180,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,4,2,51,35,ok,0,0,FI,Vianor Hosting1,2026-12-17T07:46:42+00:00
+17,37.221.66.239,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,4,4,51,33,ok,0,0,MD,ALEXHOST SRL,2026-12-17T07:47:00+00:00
+18,45.61.150.94,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,3,2,53,34,ok,0,0,US,RouterHosting LLC,2026-12-17T07:47:17+00:00
+19,83.138.53.139,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,9,0,49,34,ok,0,0,NL,Prinode AB,2026-12-17T07:47:36+00:00
+20,85.155.186.121,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,10,0,50,32,ok,0,0,US,Prinode AB,2026-12-17T07:47:54+00:00
+21,94.156.67.145,ip,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,11,0,47,34,ok,0,0,GR,GRID TELECOM SINGLE MEMBER S.A,2026-12-17T07:48:11+00:00
+27,2c7f328feeb94608aaaf99ec70cb0323,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:49:49+00:00
+28,44370f5c977e415981febf7dbb87a85c,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,19,0,0,35,ok,,,,,2026-12-17T07:50:05+00:00
+29,4d0b6e3c9c33550a005e41663a1977cb,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,35,0,0,33,ok,,,,,2026-12-17T07:50:22+00:00
+30,8f11d9067da087cb4185fa804caac2df,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:50:38+00:00
+31,d796259c44be852327623fd2e40c47f2,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:50:54+00:00
+32,eb05429d25fc57b476428cdb0a134b2f,md5,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,57,0,0,12,ok,,,,,2026-12-17T07:51:10+00:00
+33,2df705c9be0465f1c73a9f5d35147723deb16b5e,sha1,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:51:27+00:00
+34,04b13b6cd5e5291b1cde78975a140feea7fd3bc3777c53caa1ab33426c83bfcc,sha256,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:51:43+00:00
+35,b29defbbc4ebaa243c1712ccc4943374f1b6fb864c39ed9f70fceb17eee098db,sha256,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a,2026-12-17T06:58:59+00:00,,,,,not_found,,,,,2026-12-17T07:51:59+00:00

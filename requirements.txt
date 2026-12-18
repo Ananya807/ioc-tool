@@ -1,0 +1,4 @@
+requests>=2.31
+python-dotenv>=1.0
+tldextract>=5.1
+pypdf>=4.0
